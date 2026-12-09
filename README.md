@@ -1,4 +1,4 @@
-# Proyecto 1 - Predicción de Churn | Python, Pandas, Scikit-learn
+📱 Proyecto 1 - Predicción de Churn
 
 Analicé 1.000 clientes de una empresa de telefonía para predecir qué clientes se van a ir.
 
