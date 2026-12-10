@@ -1,18 +1,26 @@
-📱 Proyecto 1 - Predicción de Churn
+# Proyecto 1 - Churn de Clientes
 
-Analicé 1.000 clientes de una empresa de telefonía para predecir qué clientes se van a ir.
+## Objetivo
+Predecir qué clientes se van a ir para poder retenerlos y ahorrar dinero a la empresa.
 
-## Hallazgos
-- Los clientes que se van llevan menos tiempo: 25,5 meses vs 32,2 meses
-- Y pagan más: 75,2€ vs 67,4€
+## Datos
+- 1.000 clientes
+- Meses como cliente
+- Factura mensual
+- Si se fue o no (0 = se queda, 1 = se va)
 
-## Modelos probados
-- Árbol de Decisión: 69,5% de precisión
-- Random Forest: 70,0% de precisión (mejor modelo)
-- Random Forest con 4 variables: 66% - empeoró por ruido, descartado
+## Herramientas
+Python, pandas, scikit-learn, Random Forest
 
-## Variable más importante
-Factura mensual con un 42,9% de importancia.
+## Resultados
+- El modelo predice qué clientes tienen más riesgo de irse
+- Los clientes con menos meses y factura alta se van más
+- Con esto la empresa puede hacer ofertas para retenerlos
 
-## Conclusión
-Para retener clientes, hay que actuar sobre los clientes nuevos que pagan mucho, no sobre la permanencia.
+## Cómo usarlo
+1. Abrir `Proyecto_1_Churn.ipynb` en Google Colab
+2. Ejecutar todas las celdas
+3. Ver los resultados
+
+## Autor
+Iván Martín - Científico de Datos
